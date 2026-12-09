@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "braces": "^3.0.3",
-    "diff": ">= 3.5.0",
+    "diff": ">= 3.5.1",
     "ganache": "7.0.0",
     "mem": ">=4.0.0",
     "minimist": ">=1.2.6"
